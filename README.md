@@ -18,7 +18,7 @@ Limitações Conhecidas:
 
 ## 📁 Estrutura do Projeto
 
-\`\`\`text
+```text
 meu-projeto-ia/
 ├── data/               # Diretório do dataset (não versionado no Git)
 │   ├── train/          # Imagens de treino separadas por pastas de classes
@@ -29,7 +29,7 @@ meu-projeto-ia/
 ├── model.keras         # Modelo treinado salvo (gerado após o treino)
 ├── requirements.txt    # Dependências do projeto
 └── README.md           # Documentação do projeto
-\`\`\`
+```
 
 ## Tecnologias Utilizadas
 
